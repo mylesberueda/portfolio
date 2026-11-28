@@ -44,6 +44,10 @@ export default function RootLayout({
         </div>
         <Footer post={post} />
       </body>
+      <script
+        type='text/javascript'
+        src='http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=dcce6d7e65f65e9d57641771333535a6f6274508'
+      />
     </html>
   );
 }
