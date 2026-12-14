@@ -15,6 +15,7 @@ export function Links() {
           <Link href={LINKS.email} title='email' />
           <Link href={LINKS.bsky} title='bluesky' />
           <Link rel='me' href={LINKS.mastodon} title='mastodon' />
+          <Link rel='me' href={LINKS.calendly} title='calendly' />
         </div>
       </div>
     </Section>
