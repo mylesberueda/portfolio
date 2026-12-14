@@ -11,8 +11,10 @@ export function Links() {
         <span className='italic'>🌐 other places you can find me on the internet</span>
         <div className='flex flex-col gap-2 md:flex-row md:gap-4'>
           <Link href={LINKS.github} title='github' />
-          <Link rel='me' href={LINKS.mastodon} title='mastodon' />
           <Link href={LINKS.linkedin} title='linkedin' />
+          <Link href={LINKS.email} title='email' />
+          <Link href={LINKS.bsky} title='bluesky' />
+          <Link rel='me' href={LINKS.mastodon} title='mastodon' />
         </div>
       </div>
     </Section>

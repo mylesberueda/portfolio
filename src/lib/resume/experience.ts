@@ -10,13 +10,13 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
       end: 'current',
     },
     description: [
-      'Moved to a new product team called Workforce - an webapp that orchestrates multi-agent workflows with a focus on UX and human-in-the-loop agentic interactions.',
+      'Moved to a new product team called Workforce - a web app that orchestrates multi-agent workflows with a focus on UX and human-in-the-loop agentic interactions.',
     ].join(' '),
     entries: [
+      'Built agent capabilities, including custom tools, dynamically loaded skills, document processing, and context-management strategies that keep long-running agents on task within context limits',
       'Built UI flows for user-defined, DAG-style multi-agent workflows, letting users chain specialized agents with templated handoffs, tools, and model settings',
-      'Owned scheduled workflow execution end to end, using BullMQ on the backend and a timezone-aware scheduling UI that stores recurring runs in UTC',
-      'Reworked layout, routing, and data-fetching patterns to eliminate full-page refreshes, improve caching, and make the app feel noticeably faster to users',
-      'Started and drove mobile and tablet usability improvements after identifying demo risk, making the app workable on smaller screens for client-facing use',
+      'Owned scheduled workflow execution end to end: built a timezone-aware scheduling UI and a BullMQ job pipeline that runs recurring workflows on UTC schedules',
+      'Runs delivery cadence for a team of five: sprint planning, backlog curation, daily standups, and retros',
     ],
   },
   {
@@ -46,7 +46,7 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
       end: new Date(2024, 11),
     },
     description: [
-      'I joined Intellibridge on the R&D team, where I was responsible for implementing features on a new product called Aolytix - an infrastructure visualization tool.',
+      'I joined RVCM on the R&D team, where I was responsible for implementing features on a new product called Aolytix - an infrastructure visualization tool.',
       'My responsibilities included mentoring other devs - especially in the context of frontend development, and interfacing with users to gather feedback.',
     ].join(' '),
     entries: [
@@ -54,7 +54,7 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
       'Cut first-paint time by about 80% by optimizing graph transforms, reducing initial render from over 150ms to under 30ms as graph sizes approached 1k+ nodes',
       'Led the migration from a commercial graphing library to Cytoscape, giving the team a more extensible open-source foundation for graph-heavy features',
       'Built a Tauri desktop deployment that paired a React client with a Go backend through Rust, giving teams an alternative to inconsistent browser environments',
-      'Led authentication implementation and coordinated with third-party providers to keep auth delivery aligned with the first release timeline',
+      'Implemented Okta SSO to meet enterprise requirements, coordinating with third-party providers to ship on schedule for the first release',
     ],
   },
   {
@@ -70,7 +70,7 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
       'I joined as a junior software engineer, responsible for interfacing with clients and developing new features.',
     ].join(' '),
     entries: [
-      'Reworked a 5k-line JavaScript Shopify storefront plugin into a modular Svelte-based implementation with better Shopify integration, faster load behavior, and less breakage on theme updates',
+      'Rebuilt the Shopify storefront plugin as a modular Svelte app, cutting load time and breakage on theme updates',
       'Worked directly with Shopify store owners to deliver custom implementations tailored to their storefronts',
       'Debugged and fixed production issues in merchant storefronts, often under quick turnaround expectations when plugin behavior broke during Shopify or theme updates',
       'Helped other developers navigate Shopify API and plugin implementation details as the team expanded feature work',
